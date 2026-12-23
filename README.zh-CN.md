@@ -1,22 +1,28 @@
 # hidewood 的项目目录
 
-北京邮电大学计算机专业在读，主要做桌面工具、后端服务和 AI 智能体。这里可以按用途找到公开项目、源码和使用说明。
+北京邮电大学计算机专业在读，主要做桌面工具、后端服务和 AI 智能体。这里可以按用途找到公开项目、开发配置和课程笔记。
 
 [English](https://github.com/hidewood/hidewood) · [技术博客](https://hidewood.github.io/) · [学习计划](https://hidewood.github.io/study/) · [GitHub 主页](https://github.com/hidewood)
 
+**[小工具开发](#小工具开发)** · **[电脑配置记录](#电脑配置记录)** · **[Skills 制作](#skills-制作)** · **[课程学习](#课程学习)** · **[应用系统](#应用系统)** · **[博客](#博客)**
+
 ## 小工具开发
 
-| | 项目 | 使用入口 |
+### Windows 桌面
+
+| | 项目 | 下载 |
 | :---: | --- | --- |
-| <img src="https://raw.githubusercontent.com/hidewood/NCM-Favorite-Ball/main/assets/floating_cat.png" width="72" alt="NCM Favorite Ball"> | **[NCM Favorite Ball](https://github.com/hidewood/NCM-Favorite-Ball)**<br>在 Windows 桌面查看网易云当前曲目、切歌和收藏。 | [下载便携版](https://github.com/hidewood/NCM-Favorite-Ball/releases/latest) |
-| <img src="https://raw.githubusercontent.com/hidewood/gugugaga/main/src-tauri/icons/128x128.png" width="64" alt="Gugugaga"> | **[咕咕嘎嘎](https://github.com/hidewood/gugugaga)**<br>像素企鹅戴着围巾陪你专注，换上睡帽提醒你休息。 | [下载安装包](https://github.com/hidewood/gugugaga/releases/latest) |
-| `C` | **[命令行记账](https://github.com/hidewood/expense-recording-tool)**<br>将开销保存到 CSV，按日或按月查询总额。 | [查看示例](https://github.com/hidewood/expense-recording-tool#试记两笔) |
+| <a href="https://github.com/hidewood/gugugaga"><img src="https://raw.githubusercontent.com/hidewood/gugugaga/main/docs/images/gugugaga.png" width="76" alt="挥手的小企鹅"></a> | **[Gugugaga](https://github.com/hidewood/gugugaga)** · 专注计时<br>像素企鹅戴着围巾陪你专注，换上睡帽提醒你休息。 | [安装包](https://github.com/hidewood/gugugaga/releases/latest) |
+| <a href="https://github.com/hidewood/NCM-Favorite-Ball"><img src="https://raw.githubusercontent.com/hidewood/NCM-Favorite-Ball/main/docs/images/boki.png" width="76" alt="粉发人物头像"></a> | **[NCM Favorite Ball](https://github.com/hidewood/NCM-Favorite-Ball)** · 音乐控制<br>在桌面查看网易云当前曲目、切歌、调节音量和收藏歌曲。 | [便携版](https://github.com/hidewood/NCM-Favorite-Ball/releases/latest) |
 
-## 应用系统
+### 命令行
 
-**[智能购物 Agent](https://github.com/hidewood/shopping-agent)**　用户说「把杯子换成森林主题，预算不变」时，模型负责理解要改什么，Python 负责查商品、核对预算并更新计划。可以从[多轮对话记录](https://github.com/hidewood/shopping-agent/blob/main/docs/run-records.md)和[实验报告](https://github.com/hidewood/shopping-agent/blob/main/docs/experiment-report.md)查看具体实现。
+[**记账工具**](https://github.com/hidewood/expense-recording-tool) 将开销保存到 CSV，按日或按月查询总额。[试记两笔](https://github.com/hidewood/expense-recording-tool#试记两笔)
 
-**[鸿雁智游](https://github.com/hidewood/personalized-travel-system)**　从挑选景点到安排游览次序，系统结合个性化推荐与路径规划，提供 Vue 网页端和微信小程序。可直接查看[路线接口](https://github.com/hidewood/personalized-travel-system/blob/main/backend/routes/path.py)和[项目文档](https://github.com/hidewood/personalized-travel-system/tree/main/文档)。
+## 电脑配置记录
+
+- **编辑器**　[配置 VS Code 代码片段](https://github.com/hidewood/myblog/blob/main/source/_posts/VScode/snippet配置.md)
+- **本地开发**　[Hugo 与 PaperMod 本地预览](https://github.com/hidewood/hidewood.github.io#本地预览) · [Hexo 搭建与排错](https://github.com/hidewood/myblog/tree/main/source/_posts/Hexo)
 
 ## Skills 制作
 
@@ -29,8 +35,23 @@
 | 学术写作 | [核对论文改稿](https://github.com/hidewood/agent-skills/blob/main/skills/academic-review/SKILL.md) |
 | 技能维护 | [查找技能](https://github.com/hidewood/agent-skills/blob/main/skills/shared-skill-index/SKILL.md) · [评测技能](https://github.com/hidewood/agent-skills/blob/main/skills/skill-auditor/SKILL.md) |
 
-## 学习与写作
+## 课程学习
 
-我用 [Study Hub](https://hidewood.github.io/study/) 安排学习和复习，关注智能体评测、操作系统与并行计算。博客使用 Hugo 和 PaperMod，文章用中英文写作。
+- **学习计划**　[Study Hub](https://hidewood.github.io/study/) 用于安排课程和复习，近期关注操作系统和并行计算。
+- **编程语言**　[C](https://github.com/hidewood/myblog/tree/main/source/_posts/C) · [C++](https://github.com/hidewood/myblog/tree/main/source/_posts/C%2B%2B) · [Python](https://github.com/hidewood/myblog/tree/main/source/_posts/Python基础语法)
+- **算法练习**　[数据结构](https://github.com/hidewood/myblog/tree/main/source/_posts/Data_Structure) · [基础算法](https://github.com/hidewood/myblog/tree/main/source/_posts/Algorithms)
 
-[博客源码](https://github.com/hidewood/hidewood.github.io) · [Hexo 旧文](https://github.com/hidewood/myblog/tree/main/source/_posts) · [主页源码](https://github.com/hidewood/hidewood)
+## 应用系统
+
+### 智能体 · [智能购物 Agent](https://github.com/hidewood/shopping-agent)
+
+用户说「把杯子换成森林主题，预算不变」时，模型负责理解要改什么，Python 负责查商品、核对预算并更新计划。可以从[多轮对话记录](https://github.com/hidewood/shopping-agent/blob/main/docs/run-records.md)和[实验报告](https://github.com/hidewood/shopping-agent/blob/main/docs/experiment-report.md)查看具体实现。
+
+### 旅行规划 · [鸿雁智游](https://github.com/hidewood/personalized-travel-system)
+
+从挑选景点到安排游览次序，系统结合个性化推荐与路径规划，提供 Vue 网页端和微信小程序。可直接查看[路线接口](https://github.com/hidewood/personalized-travel-system/blob/main/backend/routes/path.py)和[项目文档](https://github.com/hidewood/personalized-travel-system/tree/main/文档)。
+
+## 博客
+
+**当前站点**　[阅读博客](https://hidewood.github.io/) · [Hugo 源码](https://github.com/hidewood/hidewood.github.io)<br>
+**历史归档**　[旧文](https://github.com/hidewood/myblog/tree/main/source/_posts) · [Hexo 源码](https://github.com/hidewood/myblog)

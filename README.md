@@ -1,42 +1,55 @@
 # Hi, I’m hidewood
 
-**Computer science at BUPT** &nbsp;·&nbsp; [中文主页](https://github.com/hidewood/hidewood/blob/main/README.zh-CN.md) &nbsp;·&nbsp; [Blog](https://hidewood.github.io/) &nbsp;·&nbsp; [Study Hub](https://hidewood.github.io/study/)
+I study computer science at BUPT. I build small Windows tools and study how AI agents handle changes to a plan.
 
-I build desktop tools and backend services. Two of my projects live in the corner of my screen. One saves the song I’m listening to, and the other reminds me to take a break.
+**[Utilities](#utilities)**　·　**[Computer setup](#computer-setup)**　·　**[Agent skills](#agent-skills)**　·　**[Coursework](#coursework)**　·　**[Applications](#applications)**　·　**[Blog](#blog)**
 
-| | On my desktop | Try it |
+## Utilities
+
+### Windows desktop
+
+| | Project | Download |
 | :---: | --- | --- |
-| <img src="https://raw.githubusercontent.com/hidewood/NCM-Favorite-Ball/main/assets/floating_cat.png" width="72" alt="NCM Favorite Ball"> | **[NCM Favorite Ball](https://github.com/hidewood/NCM-Favorite-Ball)**<br>A floating player for NetEase Cloud Music. Skip a track, adjust the volume, or save a song to a playlist without switching windows. | [Windows ZIP](https://github.com/hidewood/NCM-Favorite-Ball/releases/latest) |
-| <img src="https://raw.githubusercontent.com/hidewood/gugugaga/main/src-tauri/icons/128x128.png" width="64" alt="Gugugaga"> | **[Gugugaga](https://github.com/hidewood/gugugaga)**<br>A pixel penguin times focus sessions. It swaps its scarf for a nightcap when it’s time to rest. | [Windows installer](https://github.com/hidewood/gugugaga/releases/latest) |
+| <a href="https://github.com/hidewood/gugugaga"><img src="https://raw.githubusercontent.com/hidewood/gugugaga/main/docs/images/gugugaga.png" width="76" alt="Waving penguin"></a> | **[Gugugaga](https://github.com/hidewood/gugugaga)** · Focus timer<br>A penguin keeps time while I work. When it swaps its scarf for a nightcap, it’s time for a break. | [Installer](https://github.com/hidewood/gugugaga/releases/latest) |
+| <a href="https://github.com/hidewood/NCM-Favorite-Ball"><img src="https://raw.githubusercontent.com/hidewood/NCM-Favorite-Ball/main/docs/images/boki.png" width="76" alt="Pink-haired character"></a> | **[NCM Favorite Ball](https://github.com/hidewood/NCM-Favorite-Ball)** · Music controls<br>Skip tracks, adjust the volume or save a song to a NetEase Cloud Music playlist without switching windows. | [Portable ZIP](https://github.com/hidewood/NCM-Favorite-Ball/releases/latest) |
 
-## Selected work
+### Command line
 
-### [Shopping Agent](https://github.com/hidewood/shopping-agent)
+[**Expense Recorder**](https://github.com/hidewood/expense-recording-tool) stores purchases in a CSV file and totals them by day or month. [Try a two-entry example](https://github.com/hidewood/expense-recording-tool#试记两笔).
 
-How should a shopping assistant handle “change the mugs, but keep the same budget”? I use a language model to interpret the request and Python to check the catalog, enforce the budget, and update the shopping plan. The [conversation examples](https://github.com/hidewood/shopping-agent/blob/main/docs/run-records.md) show how that works across turns.
+## Computer setup
 
-### [Agent Skills](https://github.com/hidewood/agent-skills)
+- **Editor**　[Configure VS Code snippets](https://github.com/hidewood/myblog/blob/main/source/_posts/VScode/snippet配置.md) for code I type often.
+- **Local development**　[Run Hugo with PaperMod](https://github.com/hidewood/hidewood.github.io#本地预览) or follow my [Hexo setup notes](https://github.com/hidewood/myblog/tree/main/source/_posts/Hexo).
 
-I keep repeatable workflows in one place so I can use them across Codex, DeepSeek Harness, and Claude Code.
+## Agent skills
 
-| Workflow | Skills |
+I share these workflows across Codex, DeepSeek Harness and Claude Code. [Browse the collection](https://github.com/hidewood/agent-skills) · [Installation](https://github.com/hidewood/agent-skills#安装)
+
+| Area | Skills |
 | --- | --- |
-| Video production | [Lesson planning](https://github.com/hidewood/agent-skills/tree/main/skills/lesson-planner) · [Workout editing](https://github.com/hidewood/agent-skills/tree/main/skills/fitness-video-production) · [Voice-over](https://github.com/hidewood/agent-skills/tree/main/skills/voice-production) |
-| Writing and research | [Obsidian](https://github.com/hidewood/agent-skills/tree/main/skills/obsidian-notes) · [Blog publishing](https://github.com/hidewood/agent-skills/tree/main/skills/blog-publish) · [Reviewing manuscript revisions](https://github.com/hidewood/agent-skills/tree/main/skills/academic-review) |
-| Maintenance | [Finding skills](https://github.com/hidewood/agent-skills/tree/main/skills/shared-skill-index) · [Auditing skills](https://github.com/hidewood/agent-skills/tree/main/skills/skill-auditor) |
+| Video and audio | [Plan a lesson](https://github.com/hidewood/agent-skills/tree/main/skills/lesson-planner) · [Edit workout footage](https://github.com/hidewood/agent-skills/tree/main/skills/fitness-video-production) · [Generate a voice-over](https://github.com/hidewood/agent-skills/tree/main/skills/voice-production) |
+| Writing | [Organize Obsidian notes](https://github.com/hidewood/agent-skills/tree/main/skills/obsidian-notes) · [Publish a blog post](https://github.com/hidewood/agent-skills/tree/main/skills/blog-publish) |
+| Research | [Check a revised manuscript](https://github.com/hidewood/agent-skills/tree/main/skills/academic-review) |
+| Maintenance | [Find installed skills](https://github.com/hidewood/agent-skills/tree/main/skills/shared-skill-index) · [Audit skills](https://github.com/hidewood/agent-skills/tree/main/skills/skill-auditor) |
 
-## Project directory
+## Coursework
 
-| Area | Repositories | Tools |
-| --- | --- | --- |
-| Desktop | [Music player](https://github.com/hidewood/NCM-Favorite-Ball) · [Focus timer](https://github.com/hidewood/gugugaga) | PySide6, Tauri |
-| Command line | [CSV expense recorder](https://github.com/hidewood/expense-recording-tool) | C |
-| AI workflows | [Agent Skills](https://github.com/hidewood/agent-skills) | Python, FFmpeg |
-| Web applications | [Shopping Agent](https://github.com/hidewood/shopping-agent) · [Personalized Travel System](https://github.com/hidewood/personalized-travel-system) | FastAPI, Flask, Vue, SQLite, MySQL |
-| Publishing | [Blog source](https://github.com/hidewood/hidewood.github.io) · [Earlier posts](https://github.com/hidewood/myblog/tree/main/source/_posts) | Hugo, Hexo |
+- **Study plans**　I track my schedule and reviews in [Study Hub](https://hidewood.github.io/study/). My current interests include operating systems and parallel computing.
+- **Programming**　[Working with C](https://github.com/hidewood/myblog/tree/main/source/_posts/C) · [C++ exercises](https://github.com/hidewood/myblog/tree/main/source/_posts/C%2B%2B) · [Python fundamentals](https://github.com/hidewood/myblog/tree/main/source/_posts/Python基础语法)
+- **Algorithms**　[Data structures](https://github.com/hidewood/myblog/tree/main/source/_posts/Data_Structure) · [Algorithm practice](https://github.com/hidewood/myblog/tree/main/source/_posts/Algorithms)
 
-## Learning and writing
+## Applications
 
-I’m studying how agents recover from errors and how to test their decisions. In [Shopping Agent’s experiment report](https://github.com/hidewood/shopping-agent/blob/main/docs/experiment-report.md), I trace mistakes back to the way the model interprets requests.
+### AI agents · [Shopping Agent](https://github.com/hidewood/shopping-agent)
 
-I also study operating systems and parallel computing. My [Study Hub](https://hidewood.github.io/study/) keeps my schedule and review plans together. I write in English and Chinese on [my blog](https://hidewood.github.io/).
+“Change the mugs, but keep the budget.” The model interprets the change. Python checks the catalog, updates the plan and verifies the total. [Sample conversations](https://github.com/hidewood/shopping-agent/blob/main/docs/run-records.md) · [Experiment results](https://github.com/hidewood/shopping-agent/blob/main/docs/experiment-report.md)
+
+### Travel planning · [Personalized Travel System](https://github.com/hidewood/personalized-travel-system)
+
+The app recommends attractions and plans the order of visits for a Vue website and a WeChat Mini Program. [Route planning code](https://github.com/hidewood/personalized-travel-system/blob/main/backend/routes/path.py) · [Project documentation](https://github.com/hidewood/personalized-travel-system/tree/main/文档)
+
+## Blog
+
+**Current site**　[Read the blog](https://hidewood.github.io/) · [Hugo source](https://github.com/hidewood/hidewood.github.io)<br>
+**Archive**　[Earlier posts](https://github.com/hidewood/myblog/tree/main/source/_posts) · [Hexo source](https://github.com/hidewood/myblog)
