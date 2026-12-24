@@ -33,6 +33,7 @@
 | 视频与配音 | [讲解编排](https://github.com/hidewood/agent-skills/blob/main/skills/lesson-planner/SKILL.md) · [健身剪辑](https://github.com/hidewood/agent-skills/blob/main/skills/fitness-video-production/SKILL.md) · [旁白制作](https://github.com/hidewood/agent-skills/blob/main/skills/voice-production/SKILL.md) |
 | 笔记与博客 | [整理 Obsidian](https://github.com/hidewood/agent-skills/blob/main/skills/obsidian-notes/SKILL.md) · [发布博文](https://github.com/hidewood/agent-skills/blob/main/skills/blog-publish/SKILL.md) |
 | 学术写作 | [核对论文改稿](https://github.com/hidewood/agent-skills/blob/main/skills/academic-review/SKILL.md) |
+| 演示文稿 | [答辩 PPT](https://github.com/hidewood/agent-skills/blob/main/skills/ppt/defense-ppt/SKILL.md) |
 | 技能维护 | [查找技能](https://github.com/hidewood/agent-skills/blob/main/skills/shared-skill-index/SKILL.md) · [评测技能](https://github.com/hidewood/agent-skills/blob/main/skills/skill-auditor/SKILL.md) |
 
 ## 课程学习
