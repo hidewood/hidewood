@@ -30,5 +30,3 @@ Find attractions and plan a route between stops.<br>
 </td>
 </tr>
 </table>
-
-[中文目录](README.zh-CN.md)
